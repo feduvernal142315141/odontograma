@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 65" width="40" height="65">
+  <defs>
+    <linearGradient id="crownGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FDFBF7;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F5F0E8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8DFD2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="rootGradLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D4BFA0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#CCBC9E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C2B598;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="rootGradRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#C2B598;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#CCBC9E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4BFA0;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="highlight" cx="40%" cy="30%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  <rect x="3" y="2" width="34" height="28" rx="4" ry="4" fill="url(#crownGrad)" stroke="#D1C4B0" stroke-width="0.5"/>
+  <rect x="3" y="2" width="34" height="28" rx="4" ry="4" fill="url(#highlight)" opacity="0.4"/>
+  <path d="M 8 27 Q 8 32, 8 38 L 8 60 Q 8 63, 11 63 Q 14 63, 14 60 L 14 38 Q 14 32, 14 27 Z" fill="url(#rootGradLeft)" stroke="#B8A88E" stroke-width="0.5"/>
+  <path d="M 26 27 Q 26 32, 26 38 L 26 60 Q 26 63, 29 63 Q 32 63, 32 60 L 32 38 Q 32 32, 32 27 Z" fill="url(#rootGradRight)" stroke="#B8A88E" stroke-width="0.5"/>
+  <ellipse cx="11" cy="60" rx="3" ry="2" fill="#A89A82" opacity="0.5"/>
+  <ellipse cx="29" cy="60" rx="3" ry="2" fill="#A89A82" opacity="0.5"/>
+  <line x1="20" y1="8" x2="20" y2="24" stroke="#E0D5C5" stroke-width="0.3" opacity="0.4"/>
+  <line x1="12" y1="15" x2="28" y2="15" stroke="#E0D5C5" stroke-width="0.3" opacity="0.4"/>
+</svg>
